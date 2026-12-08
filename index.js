@@ -15,6 +15,10 @@ app.get('/login', (req, res) => {
     res.send('<h1>please login to our page</h1>')
 })
 
+app.get('/youtube', (req, res) => {
+    res.send('<h2>Chai aur Code</h2>')
+})
+
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`);
 });
