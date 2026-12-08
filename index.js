@@ -11,6 +11,10 @@ app.get('/instagram', (req, res) => {
     res.send('diegoforlan909'); 
 })
 
+app.get('/login', (req, res) => {
+    res.send('<h1>please login to our page</h1>')
+})
+
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`);
 });
